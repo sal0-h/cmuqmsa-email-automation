@@ -1,0 +1,14 @@
+# Secrets - never commit
+credentials.json
+token.json
+config.json
+
+# Generated
+dry_run_previews/
+.venv/
+__pycache__/
+*.pyc
+
+# Recipient data often contains real emails - do not commit
+merged_leaderboard.csv
+scored_report.csv

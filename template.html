@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MSA 10 Day Challenge</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Georgia, serif;
+      }
+      /* Layout */
+      .wrap {
+        background-color: rgb(196, 18, 48);
+        border-collapse: collapse;
+      }
+      .content {
+        background: #fff;
+        max-width: 800px;
+        min-width: 320px;
+        margin: 0 auto;
+      }
+      .section {
+        padding: 9px 21px;
+      }
+      .section-center {
+        padding: 7px 21px;
+        text-align: center;
+      }
+
+      /* Typography */
+      .text {
+        font: 400 12pt Georgia;
+        color: #000;
+        line-height: 1.8;
+        margin: 0 0 1em 0;
+      }
+      .text-center {
+        text-align: center;
+      }
+      .text-left {
+        text-align: left;
+      }
+      .accent {
+        color: rgb(196, 18, 48);
+      }
+      .accent-bold {
+        color: rgb(196, 18, 48);
+        font-weight: 700;
+        font-family: Georgia, Arial;
+      }
+      .italic {
+        font-style: italic;
+      }
+      .muted {
+        color: rgb(109, 110, 113);
+      }
+      .link {
+        color: rgb(196, 18, 48);
+        text-decoration: underline;
+        font-weight: 700;
+      }
+
+      .bismillah-ar {
+        color: rgb(196, 18, 48);
+        font: 400 14pt Arial;
+      }
+      .bismillah-en {
+        color: rgb(196, 18, 48);
+        margin-top: 5pt;
+      }
+      .dua-ar {
+        font: 400 13pt Arial;
+        color: #000;
+      }
+      .banner {
+        max-width: 300px;
+        width: 50%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+        border: 0;
+      }
+      .divider {
+        line-height: 8.5px;
+        font-size: 8.5px;
+      }
+      .divider-line {
+        background-color: rgb(196, 18, 48);
+        line-height: 2px;
+        font-size: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="content" role="main">
+        <!-- Banner -->
+        <div class="section section-center">
+          <img src="cid:banner_image" alt="image" class="banner" />
+        </div>
+
+        <!-- Bismillah -->
+        <div class="section section-center">
+          <p dir="rtl" class="text text-center">
+            <span class="bismillah-ar"
+              >بِسْــــــــمِ اللهِ الرَّحْمَــٰنِ الرَّحِيـــمِ</span
+            >
+          </p>
+          <p dir="ltr" class="text text-center bismillah-en">
+            In the name of Allah, the most gracious and merciful
+          </p>
+        </div>
+
+        <!-- Main body -->
+        <div class="section">
+          <p class="text text-left">Dear {{name}},</p>
+          <br />
+          <p class="text text-left">
+            Congratulations on participating in the MSA 10-Day Challenge!
+          </p>
+          <p class="text text-left">
+            We sincerely appreciate the effort, discipline, and intention you
+            showed throughout these 10 days. Choosing to commit to personal
+            growth for the sake of Allah is something to be proud of in itself.
+          </p>
+          <p class="text text-left">
+            <span class="italic"
+              >Out of 31 participants, you ranked <span class="accent-bold"
+                >{{Rank}}/31</span
+              >.</span
+            >
+          </p>
+          <p class="text text-left">
+            That said, rankings are not of the greatest importance. We
+            understand that some participants may not have submitted grading
+            forms for every single day, yet still continued completing the
+            activities consistently. What truly matters is the effort you put in
+            and the sincerity behind it, and Allah sees all of it.
+          </p>
+          <p class="text text-left">
+            MashaAllah for your efforts. We hope this challenge helped you build
+            habits that continue beyond these 10 days, especially in this
+            blessed month of Ramadan.
+          </p>
+          <br />
+          <p class="text text-left">Jazakumullahu Khayran,</p>
+          <p class="text text-left accent-bold">MSA Executive Team</p>
+        </div>
+
+        <!-- Divider -->
+        <div class="section section-center">
+          <div class="divider">&nbsp;</div>
+          <div class="divider-line">&nbsp;</div>
+        </div>
+
+        <!-- Dua -->
+        <div class="section section-center">
+          <p dir="rtl" class="text text-center">
+            <span class="dua-ar"
+              >"اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا
+              طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا"</span
+            >
+          </p>
+          <p dir="ltr" class="text text-center">
+            "O Allah, I ask You for knowledge that is of benefit, a good
+            provision, and deeds that will be accepted."
+          </p>
+          <p dir="ltr" class="text text-center">Ibn Majah: 925</p>
+          <br />
+          <p class="text text-center">
+            Follow us on Instagram
+            <a
+              href="https://www.instagram.com/cmuqmsa/"
+              target="_blank"
+              style="color: inherit; text-decoration: none"
+              ><span class="link">@cmuqmsa</span></a
+            >
+          </p>
+          <p class="text text-center">
+            Subscribe to our
+            <a
+              href="https://calendar.google.com/calendar/embed?src=msa%40andrew.cmu.edu&amp;ctz=Asia%2FQatar"
+              target="_blank"
+              style="color: inherit; text-decoration: none"
+              ><span class="link">Events Calendar</span></a
+            >!
+          </p>
+          <br />
+          <p class="text text-center muted">
+            Questions, concerns, or want to connect?
+          </p>
+          <p class="text text-center muted">
+            President: Salman Hajizada
+            <a
+              href="mailto:shajizad@andrew.cmu.edu"
+              target="_blank"
+              style="color: inherit; text-decoration: none"
+              ><span class="link">shajizad@andrew.cmu.edu</span></a
+            >
+          </p>
+          <p class="text text-center muted">
+            Vice President: Sulthan Albukhari
+            <a
+              href="mailto:malbukha@andrew.cmu.edu"
+              target="_blank"
+              style="color: inherit; text-decoration: none"
+              ><span class="link">malbukha@andrew.cmu.edu</span></a
+            >
+          </p>
+          <p class="text text-center muted">
+            Secretary: Razan Murshid
+            <a
+              href="mailto:rmurshid@andrew.cmu.edu"
+              target="_blank"
+              style="color: inherit; text-decoration: none"
+              ><span class="link">rmurshid@andrew.cmu.edu</span></a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

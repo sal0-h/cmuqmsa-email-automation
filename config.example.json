@@ -1,0 +1,14 @@
+{
+  "sender_email": "your-org@example.edu",
+  "sender_name": "Your Organization Name",
+  "subject": "Your Email Subject Line",
+  "recipients_csv": "recipients.csv",
+  "template_html": "template.html",
+  "image_file": "banner.png",
+  "image_cid": "banner_image",
+  "name_column": "Cleaned_Full_Name",
+  "email_column": "email",
+  "test_rank_column": "Rank",
+  "test_rank_value": "0",
+  "delay_seconds": 1.5
+}

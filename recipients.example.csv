@@ -1,0 +1,4 @@
+Rank,Cleaned_Full_Name,Cleaned_Andrew_ID,Total_Challenge_Score,Bonus_Points,Final_Score,email
+1,Jane Doe,jdoe,70,8,78,jdoe@example.edu
+2,John Smith,jsmith,68,8,76,jsmith@example.edu
+0,Test Recipient,testuser,0,0,0,test@example.edu
